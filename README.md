@@ -39,8 +39,9 @@ I am a results-driven technologist specializing in the intersection of hardware 
 ---
 
 ### 📊 GitHub Dynamics
-![Ghulam's GitHub stats](https://github-readme-stats.vercel.app/api?username=ghulamrasoolshirzai2003&show_icons=true&theme=transparent&rank_icon=github&border_radius=10)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ghulamrasoolshirzai2003&layout=compact&theme=transparent&border_radius=10)
+* 🛠️ **Consistent Contributor:** Actively developing across all technical repositories.
+* 💻 **Primary Stack:** JavaScript, PHP, Java, and Embedded C.
+* 📈 **Growth Mindset:** Daily commits focused on AI Automation and IoT integration.
 
 ---
 
